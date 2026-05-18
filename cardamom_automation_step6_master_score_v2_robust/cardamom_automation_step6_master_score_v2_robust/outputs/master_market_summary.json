@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-05-14T17:45:50",
+  "master_market_score": 72.05,
+  "master_market_view": "Mild Uptrend",
+  "confidence": "High",
+  "recommended_action": "Mild firm view. Use staggered buying, hold good-quality stock, and watch next auction arrivals.",
+  "module_weights": {
+    "auction": 45,
+    "buyer": 15,
+    "weather_market_support": 20,
+    "export": 15,
+    "mandi": 5
+  },
+  "scores_used": {
+    "auction_score": 80.0,
+    "buyer_demand_score": 77.0,
+    "weather_health_score_raw": 42.5,
+    "weather_market_support_score_used": 57.5,
+    "export_demand_score": 65.0,
+    "domestic_mandi_score": 65.0
+  },
+  "source_files_used": {
+    "auction": "C:\\Users\\nandl\\Downloads\\NV AI ANALYSIS\\cardamom_automation_starter_step1_universal_windows\\cardamom_automation_starter_step1_universal_windows\\outputs\\auction_summary_latest.json",
+    "buyer": "C:\\Users\\nandl\\Downloads\\NV AI ANALYSIS\\cardamom_automation_step2_buyer_parser_v2\\cardamom_automation_step2_buyer_parser_v2\\outputs\\buyer_demand_summary.json",
+    "weather": "C:\\Users\\nandl\\Downloads\\NV AI ANALYSIS\\cardamom_automation_step3_village_weather_10day\\cardamom_automation_step3_village_weather_10day\\outputs\\crop_weather_summary.json",
+    "export": "C:\\Users\\nandl\\Downloads\\NV AI ANALYSIS\\cardamom_automation_step4_export_demand_v4_fast_debug\\cardamom_automation_step4_export_demand_v4_fast_debug\\outputs\\export_demand_summary.json",
+    "mandi": "C:\\Users\\nandl\\Downloads\\NV AI ANALYSIS\\cardamom_automation_step5_mandi_demand_v2_discovery\\cardamom_automation_step5_mandi_demand_v2_discovery\\outputs\\mandi_summary.json"
+  },
+  "notes": [
+    "Auction score is weighted highest because it captures actual price, arrivals and sold percentage.",
+    "Weather/crop score is inverted for market direction because crop stress can support prices.",
+    "Export is treated as a slower monthly macro-demand signal.",
+    "Domestic mandi is kept low weight because small cardamom auction data is more reliable for short-term trading.",
+    "If all scores show 50, Step 6 did not find Step 1-5 JSON outputs. Check source_discovery_log.csv and copy JSON files into the inputs folder."
+  ]
+}

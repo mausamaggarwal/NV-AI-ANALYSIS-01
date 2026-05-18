@@ -1,0 +1,6 @@
+module,source_file,raw_score,market_score_used,weight_percent
+Auction Price + Arrivals + Sold %,C:\Users\nandl\Downloads\NV AI ANALYSIS\cardamom_automation_starter_step1_universal_windows\cardamom_automation_starter_step1_universal_windows\outputs\auction_summary_latest.json,80.0,80.0,45
+Buyer Strength,C:\Users\nandl\Downloads\NV AI ANALYSIS\cardamom_automation_step2_buyer_parser_v2\cardamom_automation_step2_buyer_parser_v2\outputs\buyer_demand_summary.json,77.0,77.0,15
+Village Weather / Crop Risk,C:\Users\nandl\Downloads\NV AI ANALYSIS\cardamom_automation_step3_village_weather_10day\cardamom_automation_step3_village_weather_10day\outputs\crop_weather_summary.json,42.5,57.5,20
+Government Export Demand,C:\Users\nandl\Downloads\NV AI ANALYSIS\cardamom_automation_step4_export_demand_v4_fast_debug\cardamom_automation_step4_export_demand_v4_fast_debug\outputs\export_demand_summary.json,65.0,65.0,15
+Domestic Mandi Demand,C:\Users\nandl\Downloads\NV AI ANALYSIS\cardamom_automation_step5_mandi_demand_v2_discovery\cardamom_automation_step5_mandi_demand_v2_discovery\outputs\mandi_summary.json,65.0,65.0,5

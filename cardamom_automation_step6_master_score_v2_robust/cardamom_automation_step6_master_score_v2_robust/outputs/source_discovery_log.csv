@@ -1,0 +1,6 @@
+expected_filename,search_root,candidate_path,modified_at
+auction_summary_latest.json,C:\Users\nandl\Downloads,C:\Users\nandl\Downloads\NV AI ANALYSIS\cardamom_automation_starter_step1_universal_windows\cardamom_automation_starter_step1_universal_windows\outputs\auction_summary_latest.json,2026-05-14T15:49:29
+buyer_demand_summary.json,C:\Users\nandl\Downloads,C:\Users\nandl\Downloads\NV AI ANALYSIS\cardamom_automation_step2_buyer_parser_v2\cardamom_automation_step2_buyer_parser_v2\outputs\buyer_demand_summary.json,2026-05-14T16:14:05
+crop_weather_summary.json,C:\Users\nandl\Downloads,C:\Users\nandl\Downloads\NV AI ANALYSIS\cardamom_automation_step3_village_weather_10day\cardamom_automation_step3_village_weather_10day\outputs\crop_weather_summary.json,2026-05-14T16:32:28
+export_demand_summary.json,C:\Users\nandl\Downloads,C:\Users\nandl\Downloads\NV AI ANALYSIS\cardamom_automation_step4_export_demand_v4_fast_debug\cardamom_automation_step4_export_demand_v4_fast_debug\outputs\export_demand_summary.json,2026-05-14T17:21:04
+mandi_summary.json,C:\Users\nandl\Downloads,C:\Users\nandl\Downloads\NV AI ANALYSIS\cardamom_automation_step5_mandi_demand_v2_discovery\cardamom_automation_step5_mandi_demand_v2_discovery\outputs\mandi_summary.json,2026-05-14T17:36:12

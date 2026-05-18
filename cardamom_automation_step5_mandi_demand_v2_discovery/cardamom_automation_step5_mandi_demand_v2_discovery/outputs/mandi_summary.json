@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-05-14T17:36:12",
+  "source_name": "data.gov.in Current Daily Price of Various Commodities from Various Markets (Mandi)",
+  "resource_id": "9ef84268-d588-465a-a308-a864a43d0070",
+  "records_parsed": 1,
+  "broad_records_scanned": 420,
+  "unique_commodities_seen": 110,
+  "latest_arrival_date": "14/05/2026",
+  "markets_count": 1,
+  "states_count": 1,
+  "priority_market_records": 1,
+  "avg_modal_price": 260000.0,
+  "latest_avg_modal_price": 260000.0,
+  "min_modal_price": 260000.0,
+  "max_modal_price": 260000.0,
+  "domestic_mandi_score": 65,
+  "domestic_mandi_view": "Domestic Mandi Data Parsed with Priority Markets",
+  "finding": "Cardamom/elaichi-like records were found in the mandi API.",
+  "notes": [
+    "Use this as a domestic demand/price reference, not as the only trading trigger.",
+    "Auction price and buyer strength remain more important for small cardamom short-term trend.",
+    "If no records are parsed but broad_records_scanned is high, it means this current data.gov.in resource is not exposing cardamom data in the scanned pages."
+  ]
+}

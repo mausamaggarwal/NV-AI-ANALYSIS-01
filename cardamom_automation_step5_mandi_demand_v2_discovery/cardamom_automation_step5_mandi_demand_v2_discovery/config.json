@@ -1,0 +1,18 @@
+{
+  "source": {
+    "name": "data.gov.in Current Daily Price of Various Commodities from Various Markets (Mandi)",
+    "resource_id": "9ef84268-d588-465a-a308-a864a43d0070",
+    "api_base": "https://api.data.gov.in/resource/9ef84268-d588-465a-a308-a864a43d0070",
+    "resource_page": "https://www.data.gov.in/resource/current-daily-price-various-commodities-various-markets-mandi",
+    "catalog_page": "https://www.data.gov.in/catalog/current-daily-price-various-commodities-various-markets-mandi",
+    "default_api_key": "579b464db66ec23bdd000001cdd3946e44ce4aad7209ff7b23ac571b"
+  },
+  "commodity_search_terms": [
+    "Cardamoms", "Cardamom", "Small Cardamom", "Green Cardamom", "CARDAMOM", "CARDAMOMS", "Elaichi", "Elachi", "Ilachi", "Ilaychi", "Elaichi Green"
+  ],
+  "priority_markets": ["Delhi", "Khari Baoli", "Mumbai", "Kolkata", "Kochi", "Kattappana", "Idukki", "Bodinayakkanur", "Bodinayakanur"],
+  "request_timeout_seconds": 20,
+  "page_limit": 100,
+  "max_filtered_pages": 20,
+  "max_broad_pages": 250
+}

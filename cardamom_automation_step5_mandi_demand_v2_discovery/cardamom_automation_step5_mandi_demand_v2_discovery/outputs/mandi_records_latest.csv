@@ -1,0 +1,2 @@
+state,district,market,commodity,variety,grade,arrival_date,min_price,max_price,modal_price,raw_json
+Maharashtra,Mumbai,Mumbai APMC,Cardamom,Other,Local,14/05/2026,140000,380000,260000,"{""state"": ""Maharashtra"", ""district"": ""Mumbai"", ""market"": ""Mumbai APMC"", ""commodity"": ""Cardamom"", ""variety"": ""Other"", ""grade"": ""Local"", ""arrival_date"": ""14/05/2026"", ""min_price"": 140000, ""max_price"": 380000, ""modal_price"": 260000}"
